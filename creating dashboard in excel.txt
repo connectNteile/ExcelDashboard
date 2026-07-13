@@ -1,0 +1,29 @@
+Creating dashboard in excel
+-open the excel sheet
+-click on insert and click on table or use ctrl t 
+-select the range from the dialog box and tick the table header box
+-click on ok
+-Under table name , type a name for the table.
+-Next, click on insert and click pivot table
+-click on select a table or range
+-click on new worksheet for location of the pivot table
+-click on ok.
+-click on the pivot pane and click on the fields you want to you and create the pivot table
+-Next, click on the pivotTable and click on pivotChart
+-Select chart type and other details and click on ok
+-Click on the + sign beside to chart to add title and other details.
+-Next select the chart and click on slizer under the pivot Analyzer menu (insert slicer). its a fliter for the chart to show each item at at time.
+-create the third pivot table, chart and slizer to analyze a particular subset information that you want.
+-Next insert a new sheet and rename it dashboard
+-Move the pivot chart and slicer to the dashboard sheet
+-right click on each slicer and click on report connection and check the pivot tables (all) and click on ok
+- adjust the slicer to be sam size (width $ height) and remove the slicer header(optional) by right clicking and selecting properties.
+- right clik the slicer and disable resizing and moving
+- us text box to add title to the dashboard
+- add other design, image, background colours, shapes, logo etc as you want to design the dashboard.
+- click on view menu and uncheck gridlines to remove the cells lines.
+- click on page layout menu and click on any theme you want.
+- click all the other tabs and right click and hide them , leaving only the dashboard tab
+- Once you add data to the table, go to the dashboard slicer, and right click and refresh to uupdate the dashboar
+@@@
+
